@@ -1,0 +1,21 @@
+{
+  "default": "someone-menu.mp3",
+  "christmas": "christmas.mp3",
+  "halloween": "halloween.mp3",
+  "thanksgiving": "thanksgiving.mp3",
+  "aprilfools": "aprilfools.mp3",
+  "newyears": "newyears.mp3",
+  "lunarnewyear": "lunarnewyear.mp3",
+  "valentines": "valentines.mp3",
+  "july4": "july4.mp3",
+  "stpatricks": "stpatricks.mp3",
+  "veterans": "veterans2.mp3",
+  "memorial": "memorial.mp3",
+  "easter": "easter.mp3",
+  "cinco": "cinco.mp3",
+  "mothers": "mothers.mp3",
+  "fathers": "fathers.mp3",
+  "juneteenth": "juneteenth.mp3",
+  "pride": "pride.mp3",
+  "birthday": "birthday.mp3"
+}
