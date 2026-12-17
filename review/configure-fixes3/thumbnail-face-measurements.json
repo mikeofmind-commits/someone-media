@@ -1,0 +1,295 @@
+{
+ "marker": "configure-fixes3-v1",
+ "detector": "YuNet face_detection_yunet_2023mar (scripts/models), score threshold 0.6",
+ "rule": {
+  "faceHeightFraction": 0.357,
+  "faceTopMargin": 0.1,
+  "centerX": 0.5,
+  "tileSize": [
+   480,
+   480
+  ]
+ },
+ "thumbnails": {
+  "w-392-australian": {
+   "cx": 0.4974,
+   "top": 0.1046,
+   "bottom": 0.4592,
+   "height": 0.3546,
+   "faces": 1
+  },
+  "w-392-black": {
+   "cx": 0.5038,
+   "top": 0.1055,
+   "bottom": 0.4568,
+   "height": 0.3512,
+   "faces": 1
+  },
+  "w-392-brazilian": {
+   "cx": 0.4996,
+   "top": 0.0785,
+   "bottom": 0.4532,
+   "height": 0.3748,
+   "faces": 1
+  },
+  "w-392-british": {
+   "cx": 0.502,
+   "top": 0.1028,
+   "bottom": 0.4579,
+   "height": 0.3552,
+   "faces": 1
+  },
+  "w-392-chinese": {
+   "cx": 0.5023,
+   "top": 0.0998,
+   "bottom": 0.46,
+   "height": 0.3601,
+   "faces": 1
+  },
+  "w-392-colombian": {
+   "cx": 0.5033,
+   "top": 0.1044,
+   "bottom": 0.4578,
+   "height": 0.3534,
+   "faces": 1
+  },
+  "w-392-french": {
+   "cx": 0.5041,
+   "top": 0.1073,
+   "bottom": 0.4612,
+   "height": 0.3539,
+   "faces": 1
+  },
+  "w-392-indian": {
+   "cx": 0.5011,
+   "top": 0.1004,
+   "bottom": 0.454,
+   "height": 0.3536,
+   "faces": 1
+  },
+  "w-392-irish": {
+   "cx": 0.5023,
+   "top": 0.0991,
+   "bottom": 0.4588,
+   "height": 0.3598,
+   "faces": 1
+  },
+  "w-392-israeli": {
+   "cx": 0.5013,
+   "top": 0.1072,
+   "bottom": 0.4568,
+   "height": 0.3496,
+   "faces": 1
+  },
+  "w-392-italian": {
+   "cx": 0.5026,
+   "top": 0.0999,
+   "bottom": 0.4593,
+   "height": 0.3593,
+   "faces": 1
+  },
+  "w-392-japanese": {
+   "cx": 0.503,
+   "top": 0.1072,
+   "bottom": 0.456,
+   "height": 0.3487,
+   "faces": 1
+  },
+  "w-392-korean": {
+   "cx": 0.5053,
+   "top": 0.1133,
+   "bottom": 0.4486,
+   "height": 0.3353,
+   "faces": 1
+  },
+  "w-392-persian": {
+   "cx": 0.4999,
+   "top": 0.1168,
+   "bottom": 0.4575,
+   "height": 0.3407,
+   "faces": 1
+  },
+  "w-392-spanish": {
+   "cx": 0.5038,
+   "top": 0.1072,
+   "bottom": 0.459,
+   "height": 0.3518,
+   "faces": 1
+  },
+  "w-392-swedish": {
+   "cx": 0.5015,
+   "top": 0.1035,
+   "bottom": 0.454,
+   "height": 0.3505,
+   "faces": 1
+  },
+  "w-392-thai": {
+   "cx": 0.5032,
+   "top": 0.108,
+   "bottom": 0.4609,
+   "height": 0.3529,
+   "faces": 1
+  },
+  "w-392-ukrainian": {
+   "cx": 0.5041,
+   "top": 0.101,
+   "bottom": 0.4607,
+   "height": 0.3597,
+   "faces": 1
+  },
+  "w-392-venezuelan": {
+   "cx": 0.5002,
+   "top": 0.1077,
+   "bottom": 0.4579,
+   "height": 0.3503,
+   "faces": 1
+  },
+  "w-392-vietnamese": {
+   "cx": 0.4997,
+   "top": 0.1065,
+   "bottom": 0.4503,
+   "height": 0.3438,
+   "faces": 1
+  },
+  "w-393-american": {
+   "cx": 0.4967,
+   "top": 0.1125,
+   "bottom": 0.4571,
+   "height": 0.3446,
+   "faces": 1
+  },
+  "w-393-argentinian": {
+   "cx": 0.5028,
+   "top": 0.1006,
+   "bottom": 0.4471,
+   "height": 0.3465,
+   "faces": 1
+  },
+  "w-393-australian": {
+   "cx": 0.4989,
+   "top": 0.108,
+   "bottom": 0.4563,
+   "height": 0.3482,
+   "faces": 1
+  },
+  "w-393-black": {
+   "cx": 0.5028,
+   "top": 0.1077,
+   "bottom": 0.4616,
+   "height": 0.3539,
+   "faces": 1
+  },
+  "w-393-brazilian": {
+   "cx": 0.4966,
+   "top": 0.1069,
+   "bottom": 0.4558,
+   "height": 0.3488,
+   "faces": 1
+  },
+  "w-393-british": {
+   "cx": 0.4987,
+   "top": 0.1012,
+   "bottom": 0.4597,
+   "height": 0.3585,
+   "faces": 1
+  },
+  "w-393-colombian": {
+   "cx": 0.5007,
+   "top": 0.1009,
+   "bottom": 0.4548,
+   "height": 0.3539,
+   "faces": 1
+  },
+  "w-393-french": {
+   "cx": 0.5012,
+   "top": 0.0956,
+   "bottom": 0.4607,
+   "height": 0.3651,
+   "faces": 1
+  },
+  "w-393-greek": {
+   "cx": 0.5007,
+   "top": 0.1081,
+   "bottom": 0.4584,
+   "height": 0.3503,
+   "faces": 1
+  },
+  "w-393-indian": {
+   "cx": 0.4986,
+   "top": 0.114,
+   "bottom": 0.4605,
+   "height": 0.3465,
+   "faces": 1
+  },
+  "w-393-irish": {
+   "cx": 0.5001,
+   "top": 0.0995,
+   "bottom": 0.4587,
+   "height": 0.3592,
+   "faces": 1
+  },
+  "w-393-israeli": {
+   "cx": 0.5032,
+   "top": 0.0735,
+   "bottom": 0.4516,
+   "height": 0.378,
+   "faces": 1
+  },
+  "w-393-italian": {
+   "cx": 0.4992,
+   "top": 0.1048,
+   "bottom": 0.4644,
+   "height": 0.3596,
+   "faces": 1
+  },
+  "w-393-japanese": {
+   "cx": 0.5029,
+   "top": 0.0991,
+   "bottom": 0.451,
+   "height": 0.3519,
+   "faces": 1
+  },
+  "w-393-korean": {
+   "cx": 0.5021,
+   "top": 0.1092,
+   "bottom": 0.4584,
+   "height": 0.3492,
+   "faces": 1
+  },
+  "w-393-norwegian": {
+   "cx": 0.4957,
+   "top": 0.1004,
+   "bottom": 0.4561,
+   "height": 0.3556,
+   "faces": 1
+  },
+  "w-393-russian": {
+   "cx": 0.4952,
+   "top": 0.1057,
+   "bottom": 0.4638,
+   "height": 0.3581,
+   "faces": 1
+  },
+  "w-393-scottish": {
+   "cx": 0.4994,
+   "top": 0.0939,
+   "bottom": 0.4645,
+   "height": 0.3706,
+   "faces": 1
+  },
+  "w-393-spanish": {
+   "cx": 0.4996,
+   "top": 0.0903,
+   "bottom": 0.4454,
+   "height": 0.3551,
+   "faces": 1
+  },
+  "w-393-turkish": {
+   "cx": 0.5022,
+   "top": 0.1005,
+   "bottom": 0.4588,
+   "height": 0.3583,
+   "faces": 1
+  }
+ }
+}
