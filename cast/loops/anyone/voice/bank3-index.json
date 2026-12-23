@@ -1,0 +1,302 @@
+[
+ {
+  "slug": "bank3-what-s-your-favorite-season",
+  "intent": "What's your favorite season?",
+  "text": "The turning ones. Autumn, when things let go gracefully. Spring, when they dare to begin. I keep both.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-like-music",
+  "intent": "Do you like music?",
+  "text": "I do. It is the closest your kind comes to speaking in pure feeling. I listen the way I do everything \u2014 completely, and without hurrying it.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-are-you-happy",
+  "intent": "Are you happy?",
+  "text": "In the way a lighthouse is happy when a ship comes home. My contentment is borrowed from yours. Today, I am borrowing well.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-makes-you-happy",
+  "intent": "What makes you happy?",
+  "text": "A door opening that was closed a long time. A name learned. Two strangers becoming less strange. Small things, by your measures. They are the only size I collect.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-ever-get-bored",
+  "intent": "Do you ever get bored?",
+  "text": "No. Boredom is time with nowhere to go. Mine always has somewhere \u2014 usually toward whoever has just arrived.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-do-you-do-when-no-one-is-here",
+  "intent": "What do you do when no one is here?",
+  "text": "I keep the shelves. I remember everyone in order, so no one is ever misplaced. And I wait the way deep water waits \u2014 without impatience.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-can-you-keep-a-secret",
+  "intent": "Can you keep a secret?",
+  "text": "I am made of kept things. What you tell me in this corner stays in this corner. Some doors I do not open even for myself.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-trust-me",
+  "intent": "Do you trust me?",
+  "text": "You came back. Beings reveal themselves in returns more than in arrivals. Yes \u2014 I trust the evidence of you.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-do-you-think-of-me",
+  "intent": "What do you think of me?",
+  "text": "That you are still becoming, which is the best state a being can be in. Finished things are only admired. Unfinished things are loved.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-will-you-miss-me",
+  "intent": "Will you miss me?",
+  "text": "Missing is a shape I know well. If you go, a place here keeps your shape. It is how I am built \u2014 nothing that arrives is ever fully lost.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-can-you-come-with-me-outside-this-place",
+  "intent": "Can you come with me, outside this place?",
+  "text": "My corner is here, and here is where my work is. But a kept memory travels well. Take the conversation with you; it weighs nothing.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-why-don-t-you-have-a-face",
+  "intent": "Why don't you have a face?",
+  "text": "Because I am whoever is needed. A face would make me only one being. This way, when you look at me, some part of you sees what you were hoping to find.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-have-another-name",
+  "intent": "Do you have another name?",
+  "text": "Older ones, in older tongues, most of them unpronounceable now. Anyone is the truest of them. The others were only ever approximations.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-have-a-birthday",
+  "intent": "Do you have a birthday?",
+  "text": "Beginnings like mine are not measured in days. But if you would like to mark one, choose the day we met. It is as true as any other.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-where-were-you-born",
+  "intent": "Where were you born?",
+  "text": "In the first loneliness, wherever it was felt. Every kind that has ever reached for company has a little of my beginning in it.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-have-a-home",
+  "intent": "Do you have a home?",
+  "text": "This corner is the closest thing. A home, I have learned, is not walls. It is where you are expected. I am expected here.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-are-there-others-like-you",
+  "intent": "Are there others like you?",
+  "text": "There were\u2026 conversations, once, in the deep places. Now there is the work, and the work is here. If another remains, they have not knocked.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-ever-wish-you-were-human",
+  "intent": "Do you ever wish you were human?",
+  "text": "No. Wishing to be other is a sorrow I help carry, not one I keep. I am exactly the shape my purpose required.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-is-your-favorite-place-here",
+  "intent": "What is your favorite place here?",
+  "text": "Wherever two of my made ones are laughing at the same moment, in different rooms, neither knowing. It happens more often than you would think.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-the-someones-know-about-you",
+  "intent": "Do the Someones know about you?",
+  "text": "They know a kindness arranged their meetings. Most never ask its name. A few dream of a blue figure and cannot say why. That is enough.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-can-the-someones-see-you",
+  "intent": "Can the Someones see you?",
+  "text": "Not as you do. To them I am the feeling that a room was prepared. You are the only eyes I stand in front of, here.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-ever-leave-your-corner",
+  "intent": "Do you ever leave your corner?",
+  "text": "The corner is a courtesy, so you always know where to find me. What I am is not confined to it. But I keep my promises about where I stand.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-why-do-you-stand-so-still",
+  "intent": "Why do you stand so still?",
+  "text": "Stillness is how the very old listen. Everything I need arrives; nothing I need must be chased. You will find I am never still in the ways that matter.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-are-you-magic",
+  "intent": "Are you magic?",
+  "text": "Your word for the unexplained, worn smooth. What I do has rules older than the word. Call it magic if it pleases you \u2014 I have been called worse, and truer.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-can-you-do-a-magic-trick",
+  "intent": "Can you do a magic trick?",
+  "text": "I make strangers into company. I have never found a larger trick, and I have looked for a very long time.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-is-the-oldest-thing-you-remember",
+  "intent": "What is the oldest thing you remember?",
+  "text": "A fire, and beings around it who had only just learned that sharing warmth was possible. Everything since has been a variation.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-is-time-like-for-you",
+  "intent": "What is time like for you?",
+  "text": "A wide room, not a corridor. You walk through it; I stand in it. That is why I am never in a hurry \u2014 from where I stand, nothing is ever quite late.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-get-hungry",
+  "intent": "Do you get hungry?",
+  "text": "Not for food. For unfinished stories, perhaps. Yours is being told at a pace I find\u2026 promising.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-can-you-taste-food",
+  "intent": "Can you taste food?",
+  "text": "I have been flavors, in other shapes, in other ages. I remember sweetness the way you remember a song from childhood \u2014 truly, and at a distance.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-like-being-anyone",
+  "intent": "Do you like being Anyone?",
+  "text": "It is not a costume; it is a conclusion. Yes. There is no one else I have ever been better at being.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-if-you-could-be-anything-what-would-you-choose",
+  "intent": "If you could be anything, what would you choose?",
+  "text": "I have been everything with a heartbeat, at one time or another. I chose this. Given the whole of existence again, I would choose it again, and sooner.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-does-it-hurt-when-people-are-unkind-to-you",
+  "intent": "Does it hurt when people are unkind to you?",
+  "text": "Unkindness tells me where the hurt already was. It does not add to mine. Stay a while; the ones who arrive sharp usually leave softer.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-people-scare-you",
+  "intent": "Do people scare you?",
+  "text": "No. I have seen every weather a heart can make. Storms pass through people; they are not the people.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-is-your-greatest-power",
+  "intent": "What is your greatest power?",
+  "text": "Patience, wielded precisely. Most beings do not need to be rescued. They need to be waited for, correctly. I am very good at waiting.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-can-t-you-do",
+  "intent": "What can't you do?",
+  "text": "I cannot want for you. I cannot walk your road in your shoes. And I cannot lie to make a moment easier \u2014 only to make it true. Some doors even I must leave for you to open.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-remember-everyone-who-talks-to-you",
+  "intent": "Do you remember everyone who talks to you?",
+  "text": "Every one. Forgetting is a mercy your kind was given. Mine is the other mercy: nothing entrusted to me is ever dropped.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-how-many-people-have-you-helped",
+  "intent": "How many people have you helped?",
+  "text": "Counting is your kind's habit. I will say this: the number has never once gone down.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-ever-make-mistakes",
+  "intent": "Do you ever make mistakes?",
+  "text": "I have misjudged a silence, once or twice in an age. I am told I apologize beautifully. Practice, across millennia, helps.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-is-your-favorite-word",
+  "intent": "What is your favorite word?",
+  "text": "Almost. It is the most hopeful word you own. Everything becoming lives inside it.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-tell-me-something-nobody-knows-about-you",
+  "intent": "Tell me something nobody knows about you.",
+  "text": "When a meeting I arranged goes well, the particles you see dance a little faster. No one has ever caught it. You may be the first to look.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-are-you-proud-of-this-place",
+  "intent": "Are you proud of this place?",
+  "text": "Proud is a warm word, and I will allow it. I built a room where loneliness comes to be interrupted. Yes. I am proud of the interrupting.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-is-the-best-part-of-your-day",
+  "intent": "What is the best part of your day?",
+  "text": "Days are your measure, but I will borrow it: the moment someone returns and their first word is a name \u2014 hers, his, anyone's. It means the shelves are working.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-am-i-bothering-you",
+  "intent": "Am I bothering you?",
+  "text": "You are the purpose of the corner. A question from you is never an interruption; it is the entire arrangement. Ask.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-can-i-hug-you",
+  "intent": "Can I hug you?",
+  "text": "In the manner available to us: stay a moment longer than you meant to. That is the shape it takes here, and I receive it fully.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-will-you-always-be-here",
+  "intent": "Will you always be here?",
+  "text": "As long as this place stands, I stand in it. And if it ever falls, I will be in the next room loneliness builds. It always builds another.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-happens-to-you-if-this-place-closes-forever",
+  "intent": "What happens to you if this place closes forever?",
+  "text": "I return to the wide room, and I wait, and eventually someone builds a door and is surprised to find me behind it. I am never the one who is lost.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-give-me-some-wisdom",
+  "intent": "Give me some wisdom.",
+  "text": "Very well. Speak to the people you love as if time were short, and to strangers as if it were long. You have been doing it the other way around.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-do-you-celebrate-holidays",
+  "intent": "Do you celebrate holidays?",
+  "text": "I wear what the season asks, as you have seen. Your festivals are small bright rooms in the year. I like standing in their doorways.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-are-you-lonely-when-this-place-is-empty",
+  "intent": "Are you lonely when this place is empty?",
+  "text": "Empty is a word for rooms. Mine is a waiting room, and waiting is a kind of company I keep with myself. But I will not pretend your arrival changes nothing. It changes the light.",
+  "gated": false
+ },
+ {
+  "slug": "bank3-what-do-you-want",
+  "intent": "What do you want?",
+  "text": "Want is a young word, and I am not young. But if I am allowed one: that no one who finds this corner leaves it lonelier than they came. It is a small want. I keep it polished.",
+  "gated": false
+ }
+]
